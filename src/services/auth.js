@@ -1,0 +1,1 @@
+export const getAuthToken=()=>localStorage.getItem('geo_token'); export const setAuthToken=t=>localStorage.setItem('geo_token',t); export const clearAuthToken=()=>localStorage.removeItem('geo_token');
